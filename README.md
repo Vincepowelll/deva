@@ -388,3 +388,26 @@ deva supports multiple languages via `messages_*.properties` resource bundles.
 2. Translate all ~400 keys
 3. Open a PR with `i18n: zh` in title
 4. A native speaker reviews before merge
+
+
+## Build Pipeline
+
+deva uses GitHub Actions for CI/CD.
+
+### Pipeline Stages
+```
+commit → lint → test → build → push → deploy → smoke-test
+```
+
+| Stage | Runs On | Duration |
+|-------|---------|----------|
+| Lint | Every PR | 15s |
+| Test | Every PR | 3m |
+| Build | main + tags | 2m |
+| Deploy | main | 4m |
+| Smoke | main | 1m |
+
+### Artifacts
+- Docker image pushed to GHCR
+- Coverage report uploaded to Codecov
+- Binary attached to GitHub Release on tags
