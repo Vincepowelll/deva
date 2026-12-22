@@ -411,3 +411,10 @@ commit → lint → test → build → push → deploy → smoke-test
 - Docker image pushed to GHCR
 - Coverage report uploaded to Codecov
 - Binary attached to GitHub Release on tags
+
+
+## 🧰 Script Collection
+Each script is independent. No unified guarantee.
+Read source code before running.
+## 📄 License
+MIT
