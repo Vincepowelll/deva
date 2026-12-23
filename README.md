@@ -418,3 +418,10 @@ Each script is independent. No unified guarantee.
 Read source code before running.
 ## 📄 License
 MIT
+
+
+## 🐳 Docker
+Images are built automatically by GitHub Actions.
+Pin tag to avoid unexpected breaking updates.
+## 📄 License
+MIT
